@@ -73,9 +73,9 @@
               </g>,<g transform="translate(168, 0.000000)" mask="url(#mask-12)">
                 <image x="0" y="0" width="64" height="64" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAA6lBMVEWsEw3+/v6sFA7ZlJHKaWX9+vqzJiH////doJ3Nc2/KaWatFhCuGBLHYV2tFQ/irqyvGxX//v/8+Pjdn5yvHBasFQ/Wi4iyIx7doJ7u0dDcm5iwHhnov72sFA3ZlZOvGhTal5S4NjHalpTOdHHYkY7JaGTMbmvgp6Tw19b9+/qtFxGtFxKzJyGxIBqwIBrw09KxIRvViIXEWVSuGRT//v7irKr46+r79PPNcW357+67Pjj+///y29rOdHDATEf9+/v89vbGX1vLbGn89/fViYb+/f7dn538+fnbmpfDVlHBUEvlt7XXjov79fXC7ifsAAAAuElEQVRIx2NgGAWjgBaASZcNBnT0iNEgwM8KA5rq2kRo0FJV0mAHAUZ9OV4+4hzFIwPSwC8vS7Q/1ASBGpRJ8DgXyAZOEjSwjGoYFhqYxKVJ0yAiKcZNkgZFdmFRUhIftwq7FB8RGmxhPrAyY1cg4AdDE3Z2QR+Iu3nsbNjZmfGpNjYwsgTZIOTh6OXp5OJtz45fg4CpuRAjOE8zOvs6uLsyMlqzM+LTwGPBgQBuEEqCd7T4HQU0AQDYLRBcg61NAwAAAABJRU5ErkJggg=="></image>
               </g>,<g transform="translate(252, 0.000000)" mask="url(#mask-12)">
-                <image x="0" y="0" width="64" height="64" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAAAAAByaaZbAAABTElEQVRIx+3TvytFcRjH8c85XQNymXRxlYFBYdCVumdQp3CTkVIKA4ko0re+m9I1ULcoBhmkFP4Dq7KI7JTFokR+DY66ehsoyj1df8B5T09PvYZneKSoqKi/tVpr7VyHK6nZWGutTVZbO+ZIKjd2xv0DRgH42C9TzT0ApONPPFRI8uHICQGwrt7vyXOOoEtSFhZUCCx644+8xjOw5nmeF5eBJck5gfaCYFjagNYMzH/tUnDsqCrgtiQMrEDqB5Tc8lapfjhQEbA3MtogSYfQpxxMFAPAkCRNwqp7Qb7xv6Apz3ky4DJWDOwMDNRLUuyKt1nYkv53tLQN1zAYDjah5TcYBAhqQ0DWn37mpSIDG77v+5WSagPgzA0BAOTU8z2lJbmnwLLCQX63VIm7H6Dud24SBUGLMcZMtbmSmuaNMcbUSZI6Z+uj34+KKtwntdP0efMyFngAAAAASUVORK5CYII="></image>
-              </g>,<g transform="translate(336, 0.000000)" mask="url(#mask-12)">
                 <image x="0" y="0" width="64" height="64" xlink:href="data:image/png;base64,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"></image>
+              </g>,<g transform="translate(336, 0.000000)" mask="url(#mask-12)">
+                <image x="0" y="0" width="64" height="64" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAAAAAByaaZbAAABTElEQVRIx+3TvytFcRjH8c85XQNymXRxlYFBYdCVumdQp3CTkVIKA4ko0re+m9I1ULcoBhmkFP4Dq7KI7JTFokR+DY66ehsoyj1df8B5T09PvYZneKSoqKi/tVpr7VyHK6nZWGutTVZbO+ZIKjd2xv0DRgH42C9TzT0ApONPPFRI8uHICQGwrt7vyXOOoEtSFhZUCCx644+8xjOw5nmeF5eBJck5gfaCYFjagNYMzH/tUnDsqCrgtiQMrEDqB5Tc8lapfjhQEbA3MtogSYfQpxxMFAPAkCRNwqp7Qb7xv6Apz3ky4DJWDOwMDNRLUuyKt1nYkv53tLQN1zAYDjah5TcYBAhqQ0DWn37mpSIDG77v+5WSagPgzA0BAOTU8z2lJbmnwLLCQX63VIm7H6Dud24SBUGLMcZMtbmSmuaNMcbUSZI6Z+uj34+KKtwntdP0efMyFngAAAAASUVORK5CYII="></image>
               </g>
                         </g>
                         <text id="Favorite-publication" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="24" font-weight="normal" line-spacing="30" fill="#FFFFFF">
@@ -108,24 +108,24 @@
             </g>,<g transform="translate(0.000000, 132)">
               <g id="bar" transform="translate(0.000000, 42.000000)">
                 <rect id="Bg" fill="#525866" x="0" y="0" width="320" height="4" rx="2"></rect>
-                <rect id="Fill" fill="#F5F8FC" x="0" y="0" width="204.13793103448276" height="4" rx="2"></rect>
+                <rect id="Fill" fill="#F5F8FC" x="0" y="0" width="198.6206896551724" height="4" rx="2"></rect>
               </g>
               <text id="Javascript" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="24" font-weight="normal" line-spacing="30" fill="#FFFFFF">
                 <tspan x="0" y="22">Ai</tspan>
               </text>
               <text id="79" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="40" font-weight="bold" line-spacing="48" fill="#FFFFFF">
-                <tspan x="336" y="43">37</tspan>
+                <tspan x="336" y="43">36</tspan>
               </text>
             </g>,<g transform="translate(0.000000, 198)">
               <g id="bar" transform="translate(0.000000, 42.000000)">
                 <rect id="Bg" fill="#525866" x="0" y="0" width="320" height="4" rx="2"></rect>
-                <rect id="Fill" fill="#F5F8FC" x="0" y="0" width="198.6206896551724" height="4" rx="2"></rect>
+                <rect id="Fill" fill="#F5F8FC" x="0" y="0" width="193.10344827586206" height="4" rx="2"></rect>
               </g>
               <text id="Javascript" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="24" font-weight="normal" line-spacing="30" fill="#FFFFFF">
                 <tspan x="0" y="22">Architecture</tspan>
               </text>
               <text id="79" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="40" font-weight="bold" line-spacing="48" fill="#FFFFFF">
-                <tspan x="336" y="43">36</tspan>
+                <tspan x="336" y="43">35</tspan>
               </text>
             </g>
                     </g>
